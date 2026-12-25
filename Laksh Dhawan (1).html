@@ -1,0 +1,479 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Laksh Dhawan</title>
+<meta name="claude:search" content="Single page portfolio for Laksh Dhawan, software engineer. A live 3D point cloud spells the name over scanned terrain, followed by work, experience, stack and contact sections. Dark lidar-survey style.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght,SHRP@200..500,0..100&family=Lilita+One&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · shape: stage + log · genre: modern-minimal · theme: Vantage (by request) · job: hire · draw: manual
+ * hero: stage · nav: edge-aligned · footer: line · imagery: the product (generated point cloud) · signature: the name scanned in points · vantage: object/steel
+ * axes: dark/grotesk-sans/chromatic-lime · posture: restrained · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V5 · weakest: content, placeholders until real work is supplied */
+/* Layout: full-bleed cloud hero, ruled work log, full-width section cut, layer list, contact */
+:root{
+  color-scheme:dark;
+  --paper:oklch(13.5% .012 235);--paper-2:oklch(17% .014 235);
+  --ink:oklch(95% .006 230);--ink-2:oklch(82% .012 230);--muted:oklch(66% .016 230);
+  --rule:oklch(27% .014 235);--rule-2:oklch(34% .016 235);
+  --accent:oklch(89% .19 126);--accent-hi:oklch(93% .17 126);--accent-ink:oklch(19% .04 126);
+  --font:"Geologica",ui-sans-serif,system-ui,sans-serif;
+  --head:oklch(95% .006 230);--display:"Geologica",ui-sans-serif,system-ui,sans-serif;
+  --p-lo:#455770;--p-mid:#8fa8bd;--p-hi:#edf5fa;--p-hot:#ffffff;--p-near:#bff254;
+  --gutter:clamp(16px,4.5vw,64px);--section:clamp(80px,11vw,160px);--ease:cubic-bezier(.16,1,.3,1);
+}
+/* light: sky paper, tomato red, navy ink. data-mode, because the host owns data-theme */
+:root[data-mode="light"]{
+  color-scheme:light;
+  --paper:#afd8fb;--paper-2:#fff4e2;--ink:#10204a;--ink-2:#1d2f5c;--muted:#33456f;--rule:#6faedf;--rule-2:#10204a;
+  --accent:#c4231a;--accent-hi:#a81b13;--accent-ink:#fff7ea;--head:#c4231a;
+  --display:"Lilita One","Geologica",system-ui,sans-serif;
+  --band:#c4231a;--cream:#fff4e2;--cream-dim:#ffe3c4;--band-rule:#e8746c;--band-ink:#a81b13;--white:#ffffff;--navy:#10204a;
+  --p-lo:#2f6fae;--p-mid:#c4231a;--p-hi:#e33529;--p-hot:#ff8a3d;--p-near:#10204a;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;background:var(--paper)}
+body{margin:0;background:var(--paper);color:var(--ink);font:300 17px/1.6 var(--font);font-variation-settings:"SHRP" 0;-webkit-font-smoothing:antialiased}
+::selection{background:var(--accent);color:var(--accent-ink)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--display);color:var(--head);font-weight:300;font-variation-settings:"SHRP" 100;letter-spacing:-.035em;line-height:1.02;text-wrap:balance;min-width:0;overflow-wrap:break-word}
+h2{font-size:clamp(2.25rem,4.5vw,4rem)}
+h3{font-size:clamp(1.3rem,2vw,1.7rem);line-height:1.2;font-weight:400}
+a{color:inherit;text-underline-offset:.2em}
+.wrap{max-width:1440px;margin:0 auto;padding-inline:max(var(--gutter),env(safe-area-inset-left,0px)) max(var(--gutter),env(safe-area-inset-right,0px))}
+.muted{color:var(--muted)}
+
+header{position:absolute;inset:0 0 auto;z-index:3}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:80px}
+.mark{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:400}
+.mark i{width:18px;height:18px;background:radial-gradient(circle,var(--ink) 1.5px,transparent 2px) 0 0/6px 6px}
+nav{display:flex;gap:32px;font-size:15px}
+nav a{text-decoration:none;color:var(--ink-2);transition:color .2s}
+nav a:hover{color:var(--ink)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:0;border-radius:999px;background:var(--accent);color:var(--accent-ink);font:400 16px/1 var(--font);text-decoration:none;cursor:pointer;white-space:nowrap;transition:background-color .2s,transform .12s}
+.btn:hover{background:var(--accent-hi)}
+.btn:active{transform:scale(.98)}
+.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--rule-2)}
+.btn.line:hover{background:var(--paper-2)}
+.btn.small{min-height:40px;padding:0 16px;font-size:14px}
+
+.hero{position:relative;min-height:max(620px,100svh);display:flex;flex-direction:column;isolation:isolate}
+#cloud{position:absolute;inset:0;width:100%;height:100%;z-index:-1;-webkit-mask:linear-gradient(var(--ink) 80%,transparent);mask:linear-gradient(var(--ink) 80%,transparent)}
+.hero .wrap{width:100%;flex:1;display:flex;flex-direction:column;padding-top:104px;padding-bottom:40px;gap:24px}
+h1{flex:1;min-height:240px;margin-bottom:96px;display:flex;align-items:center;justify-content:center;font-size:clamp(4rem,15vw,13rem);line-height:.92;text-align:center}
+.live h1 span{opacity:0}
+.hero-foot{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end}
+.role{font-size:clamp(1.6rem,3vw,2.5rem);margin-bottom:8px}
+.hero-foot p{color:var(--ink-2);max-width:44ch}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.ticks{position:relative}
+.ticks::before{content:"";position:absolute;inset:0;pointer-events:none;border:1px solid var(--muted);-webkit-mask:conic-gradient(at 11px 11px,transparent 75%,var(--ink) 0) 0 0/calc(100% - 11px) calc(100% - 11px);mask:conic-gradient(at 11px 11px,transparent 75%,var(--ink) 0) 0 0/calc(100% - 11px) calc(100% - 11px)}
+.readout{display:none;padding:16px 20px;font-size:14px}
+.live .readout{display:block}
+.toggles button:disabled{opacity:.5;cursor:default}
+.readout b{display:block;font-size:26px;font-weight:200;font-variant-numeric:tabular-nums;line-height:1.2;margin-bottom:12px}
+.toggles{display:flex;gap:8px}
+.toggles button{font:400 13px/1 var(--font);min-height:36px;padding:0 16px;border-radius:999px;border:1px solid var(--rule-2);background:var(--paper);color:var(--muted);cursor:pointer;transition:color .2s,border-color .2s}
+.toggles button[aria-pressed="true"]{color:var(--ink);border-color:var(--ink-2)}
+.toggles button:hover{color:var(--ink)}
+
+section{padding-block:var(--section) 0;scroll-margin-top:0}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 48px;margin-bottom:56px}
+.head p{color:var(--ink-2);max-width:40ch}
+
+.log{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.log li{display:grid;grid-template-columns:88px minmax(0,5fr) minmax(0,4fr) auto;gap:32px;align-items:center;padding:32px 0;border-bottom:1px solid var(--rule);position:relative}
+.log li::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.log li:hover::after{transform:scaleX(1)}
+.log canvas{width:88px;height:88px}
+.log p{color:var(--ink-2);font-size:15px}
+.year{color:var(--muted);font-variant-numeric:tabular-nums;font-size:15px}
+
+.cut{position:relative}
+#profile{display:block;width:100%;height:180px}
+.roles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.roles li{border-left:1px solid var(--rule-2);padding:0 0 4px 20px;position:relative}
+.roles li::before{content:"";position:absolute;left:-4px;top:0;width:7px;height:7px;border-radius:50%;background:var(--ink)}
+.roles li:first-child::before{background:var(--accent)}
+.roles p{color:var(--ink-2);font-size:15px;margin-top:8px}
+
+.stack{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px}
+dl{margin:0;border-top:1px solid var(--rule)}
+dl div{display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;padding:24px 0;border-bottom:1px solid var(--rule)}
+dt{font-weight:400}
+dd{margin:0;color:var(--ink-2)}
+
+.contact{background:var(--paper-2);margin-top:var(--section);padding-bottom:40px}
+.contact h2{font-size:clamp(3rem,9vw,8rem);max-width:11ch}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px;margin-top:48px}
+.mail span{font-size:clamp(1.25rem,2.5vw,2rem);overflow-wrap:anywhere}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;margin-top:96px;padding-top:24px;border-top:1px solid var(--rule);font-size:14px;color:var(--muted)}
+
+@media (max-width:860px){
+  .mode span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .mode{padding:0 12px}
+  nav{display:none}
+  .live .readout{display:none}
+  h1{margin-bottom:112px}
+  .hero-foot,.stack{grid-template-columns:minmax(0,1fr)}
+  .log li{grid-template-columns:64px minmax(0,1fr);gap:8px 20px}
+  .log canvas{width:64px;height:64px;grid-row:span 3}
+  .log li>*:not(canvas){grid-column:2}
+  .roles{grid-template-columns:minmax(0,1fr)}
+  dl div{grid-template-columns:minmax(0,1fr);gap:4px}
+  h1{font-size:clamp(3.5rem,24vw,9rem)}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+.mode{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--rule-2);background:var(--paper);color:var(--ink);font:400 14px/1 var(--font);cursor:pointer}
+.mode i{width:16px;height:16px;border-radius:50%;background:var(--p-near);transition:transform .5s var(--ease)}
+.mode:hover i{transform:translateY(-3px)}
+.right{display:flex;gap:8px}
+.contact{color:var(--ink)}
+
+[data-mode="light"] h1,[data-mode="light"] h2,[data-mode="light"] h3{letter-spacing:0;font-weight:400}
+[data-mode="light"] .btn,[data-mode="light"] .mode{border:2px solid var(--ink);box-shadow:0 4px 0 var(--ink)}
+[data-mode="light"] .btn.line{background:var(--paper-2)}
+[data-mode="light"] .btn:active,[data-mode="light"] .mode:active{transform:translateY(4px);box-shadow:none}
+[data-mode="light"] .readout{background:var(--paper-2);border:2px solid var(--ink);border-radius:24px}
+[data-mode="light"] .ticks::before{display:none}
+[data-mode="light"] .toggles button{background:var(--paper-2)}
+[data-mode="light"] .toggles button[aria-pressed="true"]{background:var(--ink);color:var(--paper-2)}
+[data-mode="light"] .log{border:0;display:grid;gap:24px}
+[data-mode="light"] .log li,[data-mode="light"] dl,[data-mode="light"] .roles li{background:var(--paper-2);border:2px solid var(--ink);border-radius:24px;box-shadow:0 8px 0 var(--ink)}
+[data-mode="light"] .log li{padding:24px 32px;transition:transform .5s var(--ease)}
+[data-mode="light"] .log li:hover{transform:translateY(-6px) rotate(-.6deg)}
+[data-mode="light"] .log li::after,[data-mode="light"] .roles li::before{display:none}
+[data-mode="light"] .roles li{padding:24px}
+[data-mode="light"] dl{padding:0 32px}
+[data-mode="light"] dl div:last-child{border:0}
+[data-mode="light"] .contact{--paper-2:var(--band);--ink:var(--cream);--head:var(--cream);--ink-2:var(--cream);--muted:var(--cream-dim);--rule:var(--band-rule);--accent:var(--cream);--accent-ink:var(--band-ink);--accent-hi:var(--white);--rule-2:var(--navy);position:relative}
+[data-mode="light"] .contact .btn{border-color:var(--rule-2);box-shadow:0 4px 0 var(--rule-2)}
+[data-mode="light"] .contact::before{content:"";position:absolute;inset:auto 0 100%;height:24px;background:radial-gradient(circle at 50% 100%,var(--paper-2) 23px,transparent 24px) 0 0/48px 24px repeat-x}
+
+/* the flood */
+#wave{position:fixed;inset:0;pointer-events:none;background:var(--p-hi);view-transition-name:wave}
+::view-transition-old(root),::view-transition-new(root),::view-transition-new(wave),::view-transition-group(*){animation:none;mix-blend-mode:normal}
+</style>
+
+<header><div class="wrap">
+  <a class="mark" href="#top"><i aria-hidden="true"></i>Laksh Dhawan</a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#stack">Stack</a></nav>
+  <div class="right"><button type="button" class="mode" id="mode" hidden><i aria-hidden="true"></i><span>Light</span></button><a class="btn small" href="#contact">Get in touch</a></div>
+</div></header>
+
+<main id="top">
+<div class="hero">
+  <canvas id="cloud" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h1 id="name"><span>Laksh<br>Dhawan</span></h1>
+    <div class="hero-foot">
+      <div>
+        <p class="role" style="max-width:none;color:var(--ink)">Software engineer.</p>
+        <p>I turn rough problems into software that holds up.</p>
+        <div class="actions"><a class="btn" href="#work">See my work</a><a class="btn line" href="#contact">Contact me</a></div>
+      </div>
+      <div class="readout ticks">
+        <span class="muted">Points in this scan</span><b id="count">0</b>
+        <div class="toggles" role="group" aria-label="Cloud layers">
+          <button type="button" data-layer="0" aria-pressed="true">Name</button>
+          <button type="button" data-layer="1" aria-pressed="true">Ground</button>
+          <button type="button" data-layer="2" aria-pressed="true">Sweep</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- EDIT: your projects. One <li> each. -->
+<section id="work"><div class="wrap">
+  <div class="head"><h2>Selected work</h2><p>Three projects, each with the problem and what I built.</p></div>
+  <ol class="log">
+    <li><canvas data-shape="sphere" aria-hidden="true"></canvas><h3>[Project one]</h3><p>[The problem it solves and your part in it.]</p><span class="year">[Year]</span></li>
+    <li><canvas data-shape="torus" aria-hidden="true"></canvas><h3>[Project two]</h3><p>[The problem it solves and your part in it.]</p><span class="year">[Year]</span></li>
+    <li><canvas data-shape="cube" aria-hidden="true"></canvas><h3>[Project three]</h3><p>[The problem it solves and your part in it.]</p><span class="year">[Year]</span></li>
+  </ol>
+</div></section>
+
+<!-- EDIT: your roles, newest first. -->
+<section id="experience"><div class="wrap">
+  <div class="head"><h2>Experience</h2><p>Where I have worked, newest first.</p></div>
+  <div class="cut">
+    <canvas id="profile" aria-hidden="true"></canvas>
+    <ol class="roles">
+      <li><h3>[Role, company]</h3><span class="year">[Start] to now</span><p>[What you own there.]</p></li>
+      <li><h3>[Role, company]</h3><span class="year">[Start] to [end]</span><p>[What you shipped.]</p></li>
+      <li><h3>[Degree, college]</h3><span class="year">[Year]</span><p>[Focus or a highlight.]</p></li>
+    </ol>
+  </div>
+</div></section>
+
+<!-- EDIT: your real stack. -->
+<section id="stack"><div class="wrap stack">
+  <h2>What I build with</h2>
+  <dl>
+    <div><dt>Languages</dt><dd>[Your languages]</dd></div>
+    <div><dt>Frontend</dt><dd>[Frameworks and tools]</dd></div>
+    <div><dt>Backend</dt><dd>[Services and databases]</dd></div>
+    <div><dt>Delivery</dt><dd>[Cloud, CI and monitoring]</dd></div>
+  </dl>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Let’s build something.</h2>
+  <!-- EDIT: put your email inside #email, and add your GitHub and LinkedIn links. -->
+  <div class="mail"><span id="email">[your email]</span><button type="button" class="btn" id="copy">Copy email</button></div>
+  <footer><span>Laksh Dhawan, software engineer</span><span>[GitHub]&emsp;[LinkedIn]</span><a href="#top">Back to top</a></footer>
+</div></section>
+</main>
+
+<script>
+(() => {
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const repaint = [];
+const isLight = () => document.documentElement.dataset.mode === 'light';
+try { if (localStorage.getItem('mode') === 'light') document.documentElement.dataset.mode = 'light'; } catch {}
+let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+
+// Copy button
+const copy = document.getElementById('copy'), email = document.getElementById('email');
+copy.onclick = () => {
+  const done = t => { copy.textContent = t; setTimeout(() => copy.textContent = 'Copy email', 2000); };
+  if (!email.textContent.includes('@')) return done('No email added yet');
+  navigator.clipboard.writeText(email.textContent).then(() => done('Copied'), () => { getSelection().selectAllChildren(email); done('Selected, press copy'); });
+};
+
+// Small point-cloud solids in the work log, turning on hover
+document.querySelectorAll('canvas[data-shape]').forEach(c => {
+  const g = c.getContext('2d'), P = [];
+  for (let i = 0; i < 900; i++) {
+    const a = rnd() * 6.283, b = rnd() * 6.283, z = rnd() * 2 - 1;
+    if (c.dataset.shape === 'sphere') { const r = Math.sqrt(1 - z * z); P.push([r * Math.cos(a), z, r * Math.sin(a)]); }
+    else if (c.dataset.shape === 'torus') { const r = .75 + .32 * Math.cos(b); P.push([r * Math.cos(a), .32 * Math.sin(b), r * Math.sin(a)]); }
+    else { const p = [z, rnd() * 2 - 1, rnd() * 2 - 1]; p[i % 3] = i % 2 ? 1 : -1; P.push(p.map(v => v * .68)); }
+  }
+  let t = .6, raf = 0;
+  const draw = () => {
+    g.clearRect(0, 0, 176, 176); g.fillStyle = css('--ink');
+    for (const [x, y, z] of P) {
+      const X = x * Math.cos(t) - z * Math.sin(t), Z = x * Math.sin(t) + z * Math.cos(t);
+      const Y = y * .87 - Z * .5, D = y * .5 + Z * .87;
+      g.globalAlpha = .25 + .35 * (D + 1); g.fillRect(88 + X * 72, 88 + Y * 72, 2, 2);
+    }
+  };
+  c.width = c.height = 176; draw(); repaint.push(draw);
+  const li = c.closest('li');
+  li.onpointerenter = () => { if (still) return; cancelAnimationFrame(raf); (function spin() { t += .012; draw(); raf = requestAnimationFrame(spin); })(); };
+  li.onpointerleave = () => cancelAnimationFrame(raf);
+});
+
+// Section cut: a slice through scanned ground
+const prof = document.getElementById('profile');
+function profile() {
+  const w = prof.clientWidth, h = 180, d = Math.min(devicePixelRatio, 2), g = prof.getContext('2d');
+  prof.width = w * d; prof.height = h * d; g.scale(d, d); seed = 11;
+  const ink = css('--ink'), lime = css('--accent');
+  for (let x = 0; x < w; x += 2) {
+    const u = x / w, y = 100 - 34 * Math.sin(u * 7) - 18 * Math.sin(u * 19 + 2) - 30 * Math.exp(-(((u - .65) / .06) ** 2));
+    g.fillStyle = u < .33 ? lime : ink;
+    for (let k = 0; k < 9; k++) { g.globalAlpha = k ? .5 - k * .045 : 1; g.fillRect(x + rnd() * 2, y + k * k * 1.1 + rnd() * 3, 1.4, 1.4); }
+  }
+}
+profile(); addEventListener('resize', profile); repaint.push(profile);
+
+// Light / dark: a liquid wave floods out from the button's corner
+const root = document.documentElement, btn = document.getElementById('mode');
+const DUR = 1300, ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+let onMode = () => {}, busy = false;
+const label = () => { btn.querySelector('span').textContent = isLight() ? 'Dark' : 'Light'; btn.setAttribute('aria-label', isLight() ? 'Switch to dark mode' : 'Switch to light mode'); };
+btn.hidden = false; label();
+function swap() {
+  if (isLight()) delete root.dataset.mode; else root.dataset.mode = 'light';
+  try { localStorage.setItem('mode', isLight() ? 'light' : 'dark'); } catch {}
+  label(); repaint.forEach(f => f());
+}
+btn.onclick = () => {
+  if (busy) return;
+  const b = btn.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2;
+  if (still || !document.startViewTransition) { swap(); onMode(); return; }
+  busy = true;
+  const max = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y)) + 140;
+  // wobbling circle; the same vertex count in every keyframe so the edge flows
+  const ring = (rad, phase, amp) => Array.from({ length: 181 }, (_, i) => {
+    const a = i / 180 * Math.PI * 2, k = rad ? Math.max(0, rad + amp * (Math.sin(a * 7 + phase) + .6 * Math.sin(a * 13 - phase * 1.7))) : 0;
+    return `${(x + Math.cos(a) * k).toFixed(1)}px ${(y + Math.sin(a) * k).toFixed(1)}px`;
+  });
+  const reveal = [], rim = [];
+  for (let f = 0; f <= 40; f++) {
+    const t = f / 40, rad = ease(t) * max, amp = 34 * Math.sin(Math.PI * t), phase = t * 11;
+    reveal.push({ clipPath: `polygon(${ring(rad, phase, amp)})` });
+    const lip = 110 * Math.sin(Math.PI * t);
+    rim.push({ clipPath: `polygon(evenodd, ${ring(rad ? rad + lip : 0, phase + 1.4, amp * 1.3)}, ${ring(rad, phase, amp)})` });
+  }
+  let wave;
+  const vt = document.startViewTransition(() => {
+    swap(); onMode(x, y, max);
+    wave = document.createElement('div'); wave.id = 'wave'; document.body.append(wave);
+  });
+  vt.ready.then(() => {
+    root.animate(reveal, { duration: DUR, fill: 'both', pseudoElement: '::view-transition-new(root)' });
+    root.animate(rim, { duration: DUR, fill: 'both', pseudoElement: '::view-transition-new(wave)' });
+  }).catch(() => {});
+  vt.finished.finally(() => { wave?.remove(); busy = false; });
+};
+
+// Hero cloud
+const cv = document.getElementById('cloud'), h1 = document.getElementById('name'), hero = cv.parentElement;
+const gl = cv.getContext('webgl', { antialias: false, alpha: true, premultipliedAlpha: true });
+if (!gl) return;
+const VS = `
+attribute vec3 p; attribute vec2 m; // m: layer, random
+uniform vec2 res, tilt, mouse; uniform float time, dpr, sweepOn, born, floorY, shock;
+uniform mediump float light;
+uniform vec2 origin;
+uniform vec3 cLo, cMid, cHi, cHot, cNear; uniform vec3 show;
+varying vec4 col;
+void main(){
+  float name = 1.0 - step(.5, m.x);
+  vec2 c = res * .5;
+  float k = clamp(born * 1.5 - (p.x / res.x) * .5 - m.y * .25, 0.0, 1.0);
+  k = 1.0 - pow(1.0 - k, 3.0);
+  vec3 q = vec3(p.xy - c, p.z);
+  q += (1.0 - k) * (vec3(fract(m.y*91.7), fract(m.y*47.3), fract(m.y*13.1)) - .5) * vec3(res.x*.6, res.y*.9, 900.0);
+  float a = tilt.x, b = tilt.y;
+  q = vec3(q.x*cos(a) - q.z*sin(a), q.y, q.x*sin(a) + q.z*cos(a));
+  q = vec3(q.x, q.y*cos(b) - q.z*sin(b), q.y*sin(b) + q.z*cos(b));
+  float persp = 1600.0 / (1600.0 + q.z);
+  vec2 s = q.xy * persp + c;
+  float sx = mod(time, 7.0) / 7.0 * (res.x * 1.5) - res.x * .25;
+  float sweep = sweepOn * exp(-pow((s.x - sx) / 55.0, 2.0));
+  float near = smoothstep(90.0, 20.0, distance(s, mouse));
+  float band = exp(-pow((distance(s, origin) - shock) / 80.0, 2.0));
+  s += normalize(s - origin) * band * 38.0;
+  float depth = clamp(.62 - p.z / (name > .5 ? 110.0 : 1400.0), 0.0, 1.0);
+  vec3 rgb = name > .5 ? mix(cMid, cHi, depth) : mix(cLo, mix(cMid, cLo, light), clamp(sin(p.x/170.0 + p.z/140.0) + .5, 0.0, 1.0));
+  rgb = mix(rgb, cHot, clamp(sweep + band, 0.0, 1.0));
+  rgb = mix(rgb, cNear, near);
+  float al = name > .5 ? (.35 + .65*depth) * show.x : (.62 - p.z/2200.0) * show.y;
+  al = clamp(al + sweep * .5 + near * .5, 0.0, 1.0) * step(.001, name > .5 ? show.x : show.y);
+  if (name < .5) al *= smoothstep(floorY, floorY - 56.0, s.y);
+  al = mix(al, min(al * 1.7, 1.0), light);
+  col = vec4(rgb * al, al);
+  gl_PointSize = (name > .5 ? 1.5 + 1.6 * light : 1.25 + .7 * light) * dpr * persp * (1.0 + sweep * .7 + near + band * 1.5);
+  gl_Position = vec4(s.x / res.x * 2.0 - 1.0, 1.0 - s.y / res.y * 2.0, 0.0, 1.0);
+}`;
+const FS = `precision mediump float; varying vec4 col; uniform mediump float light; void main(){ if (light > .5 && distance(gl_PointCoord, vec2(.5)) > .5) discard; gl_FragColor = col; }`;
+const prog = gl.createProgram();
+for (const [type, src] of [[gl.VERTEX_SHADER, VS], [gl.FRAGMENT_SHADER, FS]]) {
+  const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); gl.attachShader(prog, s);
+}
+gl.linkProgram(prog);
+if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return;
+gl.useProgram(prog);
+gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+const buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+const aP = gl.getAttribLocation(prog, 'p'), aM = gl.getAttribLocation(prog, 'm');
+gl.enableVertexAttribArray(aP); gl.enableVertexAttribArray(aM);
+gl.vertexAttribPointer(aP, 3, gl.FLOAT, false, 20, 0); gl.vertexAttribPointer(aM, 2, gl.FLOAT, false, 20, 12);
+const U = n => gl.getUniformLocation(prog, n);
+const u = Object.fromEntries(['res','tilt','mouse','time','dpr','sweepOn','born','show','floorY','light','shock','origin','cLo','cMid','cHi','cHot','cNear'].map(n => [n, U(n)]));
+
+let floorY = 0, N = 0, W = 0, H = 0, D = 1;
+function build() {
+  const r = hero.getBoundingClientRect(), box = h1.getBoundingClientRect();
+  W = r.width; H = r.height; D = Math.min(devicePixelRatio, 2);
+  cv.width = W * D; cv.height = H * D; gl.viewport(0, 0, cv.width, cv.height);
+  seed = 7;
+  const data = [];
+  // name: rasterise, then sample into points with a little depth
+  const lines = W > 860 ? ['Laksh Dhawan'] : ['Laksh', 'Dhawan'];
+  const bw = Math.round(Math.min(W, 1440) * .9), bh = Math.round(box.height);
+  const o = document.createElement('canvas'); o.width = bw; o.height = bh;
+  const g = o.getContext('2d', { willReadFrequently: true });
+  const face = isLight() ? '"Lilita One", Geologica, system-ui, sans-serif' : 'Geologica, system-ui, sans-serif';
+  g.font = `400 100px ${face}`;
+  const widest = Math.max(...lines.map(t => g.measureText(t).width));
+  const size = Math.min(bw / widest * 100, bh / (lines.length * 1.05));
+  g.font = `400 ${size}px ${face}`;
+  g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fff';
+  lines.forEach((t, i) => g.fillText(t, bw / 2, bh / 2 + (i - (lines.length - 1) / 2) * size));
+  const px = g.getImageData(0, 0, bw, bh).data, step = W > 860 ? 3 : 2;
+  const ox = (W - bw) / 2, oy = box.top - r.top;
+  for (let y = 0; y < bh; y += step) for (let x = 0; x < bw; x += step) {
+    if (px[(y * bw + x) * 4 + 3] < 128) continue;
+    for (let l = 0; l < 2; l++) data.push(ox + x + rnd() * 1.4, oy + y + rnd() * 1.4, l ? rnd() * 60 : rnd() * 6 - 26, 0, rnd());
+  }
+  // ground: scan lines of rolling terrain receding behind the name
+  floorY = hero.querySelector('.hero-foot').getBoundingClientRect().top - r.top - 8;
+  const rows = 70, cols = Math.min(420, Math.round(W / 4));
+  for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
+    const x = (i / cols) * W * 1.6 - W * .3 + rnd() * 3, z = j / rows * 900 - 250;
+    const y = floorY - 56 - (j / rows) * 40 + 22 * Math.sin(x / 170 + z / 140) + 11 * Math.sin(x / 61 - z / 90) + rnd() * 3;
+    data.push(x, y, z, 1, rnd());
+  }
+  N = data.length / 5;
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(data), gl.STATIC_DRAW);
+  document.getElementById('count').textContent = N.toLocaleString('en-IN');
+}
+
+const origin = [0, 0]; let shockAt = 0, reach = 0;
+const show = [1, 1, 1], on = [1, 1, 1], tilt = [0, 0], want = [0, 0], mouse = [-999, -999];
+let start = 0, raf = 0, visible = true;
+function frame(now) {
+  start ||= now;
+  const t = (now - start) / 1000;
+  for (let i = 0; i < 3; i++) show[i] += (on[i] - show[i]) * (still ? 1 : .12);
+  tilt[0] += ((still ? 0 : Math.sin(t * .25) * .07 + want[0]) - tilt[0]) * .05;
+  tilt[1] += ((still ? 0 : want[1]) - tilt[1]) * .05;
+  gl.clear(gl.COLOR_BUFFER_BIT);
+  gl.uniform2f(u.res, W, H); gl.uniform1f(u.dpr, D);
+  gl.uniform2f(u.tilt, tilt[0], tilt[1]); gl.uniform2f(u.mouse, mouse[0], mouse[1]);
+  gl.uniform1f(u.floorY, floorY); gl.uniform1f(u.time, still ? 3.5 : t); gl.uniform1f(u.born, still ? 9 : t / 2.2);
+  gl.uniform1f(u.sweepOn, still ? 0 : show[2]); gl.uniform3f(u.show, show[0], show[1], show[2]);
+  const q = shockAt ? (now - shockAt) / DUR : 1;
+  gl.uniform1f(u.shock, q < 1 ? ease(Math.max(q, 0)) * reach : -999); gl.uniform2f(u.origin, origin[0], origin[1]);
+  gl.uniform1f(u.light, isLight() ? 1 : 0);
+  for (const n of ['cLo','cMid','cHi','cHot','cNear']) {
+    const hex = css('--p-' + n.slice(1).toLowerCase());
+    gl.uniform3f(u[n], ...[1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255));
+  }
+  gl.drawArrays(gl.POINTS, 0, N);
+  if (!still && visible) raf = requestAnimationFrame(frame);
+}
+const kick = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(frame); };
+
+hero.addEventListener('pointermove', e => {
+  if (still) return;
+  const r = hero.getBoundingClientRect();
+  mouse[0] = e.clientX - r.left; mouse[1] = e.clientY - r.top;
+  want[0] = (mouse[0] / W - .5) * .28; want[1] = (mouse[1] / H - .5) * -.14;
+});
+hero.addEventListener('pointerleave', () => { mouse[0] = mouse[1] = -999; want[0] = want[1] = 0; });
+document.querySelectorAll('[data-layer]').forEach(b => b.onclick = () => {
+  const i = +b.dataset.layer; on[i] = on[i] ? 0 : 1;
+  b.setAttribute('aria-pressed', !!on[i]); kick();
+});
+
+let ready = false;
+const init = () => {
+  if (ready) return; ready = true;
+  document.documentElement.classList.add('live'); build();
+  build(); kick(); // second pass: the readout changes the name box height
+  let w = W, h = H;
+  new ResizeObserver(() => { const r = hero.getBoundingClientRect(); if (Math.abs(r.width - w) > 1 || Math.abs(r.height - h) > 40) { w = r.width; h = r.height; build(); kick(); } }).observe(hero);
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (visible) kick(); }).observe(hero);
+};
+cv.addEventListener('webglcontextlost', () => { cancelAnimationFrame(raf); document.documentElement.classList.remove('live'); });
+Promise.all([document.fonts.load('400 100px Geologica'), document.fonts.load('400 100px "Lilita One"')]).then(init, init);
+onMode = (x, y, r) => {
+  if (!ready) return;
+  build(); kick();
+  if (r) { const b = hero.getBoundingClientRect(); origin[0] = x - b.left; origin[1] = y - b.top; reach = r; shockAt = performance.now(); }
+};
+setTimeout(init, 2500);
+})();
+</script>
+
+</body></html>
